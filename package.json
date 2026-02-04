@@ -1,0 +1,24 @@
+{
+  "name": "cybertron-memory",
+  "version": "1.0.0",
+  "description": "OpenClaw plugin for Cybertron Memory (Graph RAG knowledge base)",
+  "type": "module",
+  "main": "index.js",
+  "keywords": [
+    "openclaw",
+    "cybertron",
+    "memory",
+    "knowledge-graph",
+    "rag"
+  ],
+  "author": "Wylvek",
+  "license": "MIT",
+  "peerDependencies": {
+    "openclaw": ">=2026.1.29"
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.js"
+    ]
+  }
+}

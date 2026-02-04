@@ -1,0 +1,20 @@
+{
+  "id": "cybertron-memory",
+  "name": "Cybertron Memory",
+  "description": "Graph RAG knowledge base with budget-aware context retrieval",
+  "configSchema": {
+    "type": "object",
+    "properties": {
+      "baseUrl": {
+        "type": "string",
+        "default": "http://192.168.1.161:8000"
+      }
+    }
+  },
+  "uiHints": {
+    "baseUrl": {
+      "label": "Cybertron Memory API URL",
+      "placeholder": "http://192.168.1.161:8000"
+    }
+  }
+}
