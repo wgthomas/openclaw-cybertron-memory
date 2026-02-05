@@ -7,14 +7,14 @@
     "properties": {
       "baseUrl": {
         "type": "string",
-        "default": "http://192.168.1.161:8000"
+        "default": "http://localhost:8000"
       }
     }
   },
   "uiHints": {
     "baseUrl": {
       "label": "Cybertron Memory API URL",
-      "placeholder": "http://192.168.1.161:8000"
+      "placeholder": "http://localhost:8000"
     }
   }
 }

@@ -4,7 +4,7 @@
  * Provides budget-aware context retrieval, knowledge search, and graph exploration.
  */
 
-const DEFAULT_BASE_URL = "http://192.168.1.161:8000";
+const DEFAULT_BASE_URL = "http://localhost:8000";
 
 /**
  * Make HTTP request to Cybertron Memory API
@@ -51,7 +51,7 @@ export default {
       async execute(execId, params) {
         const result = await apiCall(
           getBaseUrl(),
-          "/api/v1/query/hybrid",
+          "/api/v1/query",
           "POST",
           { query: params.query, top_k: params.top_k || 5, include_entities: params.include_entities !== false }
         );
@@ -126,15 +126,11 @@ export default {
         required: ["entity_name"]
       },
       async execute(execId, params) {
+        const depth = params.depth || 1;
+        const direction = params.direction || "both";
         const result = await apiCall(
           getBaseUrl(),
-          "/api/v1/graph/neighbors",
-          "POST",
-          {
-            entity_name: params.entity_name,
-            depth: params.depth || 1,
-            direction: params.direction || "both"
-          }
+          `/api/v1/graph/neighbors/${encodeURIComponent(params.entity_name)}?depth=${depth}&direction=${direction}`
         );
         return { content: [{ type: "text", text: JSON.stringify(result, null, 2) }] };
       }
@@ -153,11 +149,10 @@ export default {
         required: ["source", "target"]
       },
       async execute(execId, params) {
+        const maxHops = params.max_hops || 5;
         const result = await apiCall(
           getBaseUrl(),
-          "/api/v1/graph/path",
-          "POST",
-          { source: params.source, target: params.target, max_hops: params.max_hops || 5 }
+          `/api/v1/graph/path?source=${encodeURIComponent(params.source)}&target=${encodeURIComponent(params.target)}&max_hops=${maxHops}`
         );
         return { content: [{ type: "text", text: JSON.stringify(result, null, 2) }] };
       }

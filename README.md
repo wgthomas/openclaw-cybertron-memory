@@ -20,7 +20,7 @@ In `~/.openclaw/openclaw.json`:
     "entries": {
       "cybertron-memory": {
         "enabled": true,
-        "baseUrl": "http://192.168.1.161:8000"
+        "baseUrl": "http://localhost:8000"
       }
     }
   }
@@ -52,4 +52,4 @@ Returns only the most relevant context that fits within 500 tokens, preventing t
 
 ## Backend
 
-Requires Cybertron Memory running at the configured `baseUrl` (default: `http://192.168.1.161:8000`).
+Requires Cybertron Memory running at the configured `baseUrl` (default: `http://localhost:8000`).
