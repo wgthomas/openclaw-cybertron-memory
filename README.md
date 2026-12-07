@@ -45,7 +45,7 @@ In `~/.openclaw/openclaw.json`:
 The `memory_context` tool lets you request a specific token budget:
 
 ```
-memory_context entity_name="Megatron2" budget_tokens=500
+memory_context entity_name="my-server" budget_tokens=500
 ```
 
 Returns only the most relevant context that fits within 500 tokens, preventing token explosion.

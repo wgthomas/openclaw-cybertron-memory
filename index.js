@@ -38,7 +38,7 @@ export default {
 
     api.registerTool({
       name: "memory_query",
-      description: "Search the Cybertron knowledge graph using hybrid retrieval (vector + graph + full-text). Returns relevant documents and entities.",
+      description: "Search the knowledge graph using hybrid retrieval (vector + graph + full-text). Returns relevant documents and entities.",
       parameters: {
         type: "object",
         properties: {

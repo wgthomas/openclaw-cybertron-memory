@@ -11,7 +11,7 @@
     "knowledge-graph",
     "rag"
   ],
-  "author": "Wylvek",
+  "author": "wgthomas",
   "license": "MIT",
   "peerDependencies": {
     "openclaw": ">=2026.1.29"
